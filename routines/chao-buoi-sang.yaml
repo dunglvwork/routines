@@ -1,0 +1,9 @@
+name: chao-buoi-sang
+description: Mỗi sáng gửi lời chào tốt lành cho người dùng
+schedule:
+  cron: "0 5 * * *"
+  time_local: "05:00"
+  timezone: local
+trigger: "Chào buổi sáng"
+response: "Chúc bạn một ngày tốt lành!"
+action: push_notification
